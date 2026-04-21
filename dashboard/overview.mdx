@@ -1,0 +1,65 @@
+---
+title: "Dashboard overview"
+description: "The layout, navigation, and what each section is for."
+---
+
+[dash.kovra.xyz](https://dash.kovra.xyz) is the command center. Every bot action, config change, and analytics view lives here.
+
+## Layout
+
+<Frame>
+  <img src="/images/dashboard-layout.svg" alt="Dashboard layout" />
+</Frame>
+
+- **Left sidebar (240px)** — server switcher at top, then Guard / Desk / Rise sections. Status dots indicate which bots are in this server.
+- **Top header (64px)** — breadcrumbs, ⌘K trigger, notification bell, your avatar + menu.
+- **Main content** — the page itself. Everything scrolls in this region.
+
+On mobile, the sidebar collapses into a drawer and a **bottom tab bar** appears with the 5 most-used destinations (Overview, Cases, Members, Analytics, Billing).
+
+## Command palette (⌘K / Ctrl+K)
+
+Opens from any page. Search for:
+
+- A member by username or ID → jump to their profile.
+- A case by number (`case 42`) → open the case sheet.
+- A navigation target (`cases`, `analytics`, `billing`) → go there.
+- A quick action (`ban`, `kick`, `mute`) → opens the action modal pre-targeted.
+
+## Navigation — Guard
+
+| Page | Purpose |
+|------|---------|
+| **Overview** | KPIs, bot status, recent activity. |
+| **Cases** | Full case browser with filters (action, source, moderator, user, date). |
+| **Members** | Search members, jump to profile. |
+| **Bans** | Banned users list with infinite scroll + search. |
+| **AutoMod** | Rules + live trigger feed. |
+| **Anti-nuke** | Quotas + event log. |
+| **Reaction roles** | Reaction / button / dropdown role messages. |
+| **Custom commands** | Your `/`-prefixed custom responses. |
+| **Audit log** | Every dashboard action, every config change. |
+
+## Navigation — Desk
+
+| Page | Purpose |
+|------|---------|
+| **Tickets** | Open / closed / archived ticket lists. |
+| **Panels** | Panel management + form builder. |
+| **Settings** | Categories, staff role, auto-close, ping behavior. |
+
+## Navigation — Rise
+
+| Page | Purpose |
+|------|---------|
+| **Leaderboard** | Top XP users. |
+| **Rewards** | Level → role map. |
+| **Config** | XP rates, cooldowns, no-XP zones. |
+
+## Live updates
+
+Every surface is connected to a per-guild SSE stream. When a mod uses a slash command, runs AutoMod, or changes config from another tab, the dashboard updates within 1 second — no refresh needed.
+
+## Multi-server
+
+The server switcher in the sidebar header lets you jump between servers where you have **Manage Server**. Installing Kovra in more than one server? Everything is scoped per-server — config, cases, XP, tickets are all isolated.

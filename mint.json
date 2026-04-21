@@ -1,0 +1,98 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Kovra",
+  "logo": {
+    "dark": "/images/logo-dark.svg",
+    "light": "/images/logo-light.svg",
+    "href": "https://kovra.xyz"
+  },
+  "favicon": "/images/favicon.svg",
+  "colors": {
+    "primary": "#2EA043",
+    "light": "#3FB950",
+    "dark": "#238636",
+    "background": {
+      "dark": "#0F1115",
+      "light": "#FAFAFA"
+    },
+    "anchors": {
+      "from": "#2EA043",
+      "to": "#3FB950"
+    }
+  },
+  "topbarLinks": [
+    {
+      "name": "Support",
+      "url": "https://discord.gg/rrsQvrrE4D"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Open Dashboard",
+    "url": "https://dash.kovra.xyz"
+  },
+  "anchors": [
+    {
+      "name": "Dashboard",
+      "icon": "table-columns",
+      "url": "https://dash.kovra.xyz"
+    },
+    {
+      "name": "Status",
+      "icon": "signal",
+      "url": "https://status.kovra.xyz"
+    },
+    {
+      "name": "Community",
+      "icon": "discord",
+      "url": "https://discord.gg/rrsQvrrE4D"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Get started",
+      "pages": ["introduction", "quickstart"]
+    },
+    {
+      "group": "Bots",
+      "pages": [
+        "features/guard",
+        "features/desk",
+        "features/rise"
+      ]
+    },
+    {
+      "group": "Features",
+      "pages": [
+        "features/automod",
+        "features/starboard",
+        "features/verification",
+        "features/anti-nuke"
+      ]
+    },
+    {
+      "group": "Dashboard",
+      "pages": ["dashboard/overview", "dashboard/moderation"]
+    },
+    {
+      "group": "Billing",
+      "pages": [
+        "billing/plans",
+        "billing/upgrading",
+        "billing/agency-addon"
+      ]
+    },
+    {
+      "group": "Reference",
+      "pages": ["faq", "legal/privacy", "legal/terms"]
+    }
+  ],
+  "footerSocials": {
+    "website": "https://kovra.xyz",
+    "discord": "https://discord.gg/rrsQvrrE4D",
+    "github": "https://github.com/kovra-bot"
+  },
+  "feedback": {
+    "thumbsRating": true,
+    "suggestEdit": true
+  }
+}

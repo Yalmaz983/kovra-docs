@@ -1,0 +1,60 @@
+---
+title: "Quickstart"
+description: "Install the three bots in your server and open the dashboard. Takes about 5 minutes."
+---
+
+<Steps>
+  <Step title="Invite the bots">
+    Visit [kovra.xyz](https://kovra.xyz) and click **Add to Discord** on each of Guard, Desk, and Rise.
+
+    Each bot only asks for the permissions it needs:
+    - **Guard** — Ban, Kick, Manage Messages, Manage Roles, Manage Channels, View Audit Log, Moderate Members.
+    - **Desk** — Manage Channels, Send Messages, Embed Links, Attach Files, Read Message History.
+    - **Rise** — Send Messages, Embed Links, Manage Roles, Connect, Speak (for voice XP).
+
+    <Tip>
+      You can install any subset. The dashboard detects which bots are in your server and only shows config for those.
+    </Tip>
+  </Step>
+
+  <Step title="Open the dashboard">
+    Go to [dash.kovra.xyz](https://dash.kovra.xyz) and sign in with Discord. Pick the server you just invited the bots to.
+
+    You'll need the **Manage Server** permission to configure anything. View-only access works without it.
+  </Step>
+
+  <Step title="Set your log channel">
+    From **Settings → Logging**, pick a channel where Guard should post moderation logs. Every ban, kick, mute, warning, and AutoMod trigger lands here with a clickable case number.
+
+    For advanced routing you can send each event class to a different channel — see [Logging](/features/guard#logging).
+  </Step>
+
+  <Step title="Turn on AutoMod">
+    From **AutoMod → Rules**, enable the presets you want. Kovra ships with sensible defaults for spam, mention flood, invite links, and new-account join flood.
+
+    Every trigger shows up in the **Triggers** feed so you can see what got caught and tune from there.
+  </Step>
+
+  <Step title="Take your first moderation action">
+    Press **⌘K / Ctrl+K** on any dashboard page to open the command palette. Type a member's name, press Enter, and pick an action — ban, kick, mute, warn, or note.
+
+    The action fires through the Action Queue and the case appears in your log channel + case browser within a second.
+  </Step>
+</Steps>
+
+## What to configure next
+
+<CardGroup cols={2}>
+  <Card title="Welcome + leave messages" icon="door-open" href="/features/guard#welcome">
+    Greet new members, announce departures, auto-assign a role on join.
+  </Card>
+  <Card title="Verification gate" icon="lock" href="/features/verification">
+    Require a button click + account-age threshold before new members can type.
+  </Card>
+  <Card title="Ticket panel" icon="ticket" href="/features/desk">
+    Post a panel with button + form so users can open tickets without pinging staff.
+  </Card>
+  <Card title="XP + role rewards" icon="trophy" href="/features/rise">
+    Turn on leveling, set rewards, hide channels from XP.
+  </Card>
+</CardGroup>

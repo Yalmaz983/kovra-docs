@@ -1,0 +1,58 @@
+---
+title: "Starboard"
+description: "Auto-feature messages that cross a star-reaction threshold into a dedicated channel."
+---
+
+Starboard surfaces the best content in your server. When a message collects enough `⭐` reactions, Kovra re-posts it in a dedicated starboard channel.
+
+## Setup
+
+1. Create a channel like `#starboard` (or `#hall-of-fame`).
+2. From **Guard → Starboard**, enable starboard and pick the channel.
+3. Set the threshold (default: 3 stars).
+4. Pick the emoji (default: `⭐`, but any custom server emoji works).
+
+That's it. New messages that reach the threshold get re-posted automatically.
+
+## Options
+
+<ResponseField name="Self-star" type="boolean" default="false">
+  Allow the message author to count their own reaction toward the threshold.
+</ResponseField>
+
+<ResponseField name="Allow bots" type="boolean" default="false">
+  Let bot messages reach the starboard.
+</ResponseField>
+
+<ResponseField name="Allow NSFW" type="boolean" default="false">
+  Include messages from channels flagged as NSFW.
+</ResponseField>
+
+<ResponseField name="Remove on unstar" type="boolean" default="true">
+  If the message drops back below the threshold, remove it from the starboard.
+</ResponseField>
+
+<ResponseField name="Ignore channels" type="channel[]">
+  Channels whose messages should never reach the starboard (e.g. `#off-topic`, `#vent`).
+</ResponseField>
+
+<ResponseField name="Ignore roles" type="role[]">
+  Messages from users with these roles never reach the starboard.
+</ResponseField>
+
+## What gets posted
+
+The starboard embed matches the Carl-bot convention:
+- Original author avatar + name
+- Original message content (with markdown preserved)
+- Jump link back to the source message
+- Attachment preview (images, gifs)
+- Star count in the title bar (`⭐ 5 | #channel`)
+
+## Unstarring
+
+If a message drops below the threshold (people remove their star), the starboard post is deleted automatically. Set **Remove on unstar** to `false` to keep historical starboard posts forever.
+
+## Starboard entries
+
+Dashboard shows every message that made it to the starboard, with star count, source channel, and a jump-to-source link. Useful for curating a "best of" archive or finding content to reshare.

@@ -1,0 +1,79 @@
+---
+title: "Plans + pricing"
+description: "Free, Premium, Lifetime, and the Agency add-on. What's gated vs what's not."
+---
+
+<CardGroup cols={4}>
+  <Card title="Free" icon="circle">
+    **$0**
+    41 features — Guard moderation, AutoMod, Desk tickets, Rise leveling with small caps.
+  </Card>
+  <Card title="Premium Monthly" icon="sparkles">
+    **$5.99 / mo**
+    All 15 gates, including Kovra Custom + unlimited rewards.
+  </Card>
+  <Card title="Premium Annual" icon="calendar">
+    **$59 / yr**
+    Same as monthly, two months free. Save $12/yr.
+  </Card>
+  <Card title="Premium Lifetime" icon="infinity">
+    **$99 once**
+    Premium forever on one server, no renewals.
+  </Card>
+</CardGroup>
+
+## What free gives you
+
+A very complete bot suite — Carl-bot's free tier minus a few high-cost features:
+
+- **Guard** — all moderation actions, AutoMod (all 10 rule types), anti-raid, anti-nuke, verification gate, starboard, warn decay, auto-role on join, reaction roles v2 (reaction + button + dropdown), custom commands v2, comprehensive logging with 8 event classes.
+- **Desk** — tickets with plaintext transcripts, panels, form builder.
+- **Rise** — leveling (15 role rewards), rank cards with Kovra branding, voice XP.
+- **Dashboard** — cases, analytics (7-day retention), audit log, member profiles, SSE live updates.
+
+## What Premium unlocks
+
+### Full gates (5 features)
+
+- **Social alerts** — YouTube / Twitch / Bluesky / Reddit / Kick / RSS / Podcast post-to-channel on new content.
+- **Kovra Custom** — rename the bot, change its avatar, pick your server's accent color.
+- **Invite tracker** — leaderboard of who invited whom, with fake/left counts.
+- **Retention curve** — 1d / 7d / 30d / 90d member retention analytics.
+- **Config import / export** — portable config JSON (clone your setup to another server).
+
+### Caps lifted (6 features)
+
+| Feature | Free | Premium |
+|---------|------|---------|
+| Custom commands | 20 | ∞ |
+| Auto-responders | 5 | ∞ |
+| Scheduled messages | 3 | ∞ |
+| Voice hubs | 1 | 5 |
+| Role rewards | 3 | 50 |
+| Active giveaways | 1 | ∞ |
+
+### Depth features (2)
+
+- **Cases retention** — 7 days → 30 days.
+- **Analytics retention curve** — full cohort retention charts.
+
+## Agency add-on (+$20/mo)
+
+On top of any Premium subscription. Strips three branding surfaces so your client servers look cleanly white-labeled:
+
+- "Powered by Kovra" footer on all bot embeds.
+- "kovra.xyz" watermark on Rise rank cards.
+- "Powered by Kovra" header on the public leaderboard.
+
+Designed for agencies running Discord servers for multiple clients. Not necessary for personal servers.
+
+## How billing works
+
+- **Processor** — LemonSqueezy. They're the Merchant of Record, so they handle EU VAT, US sales tax, refunds, and chargebacks. You'll see "LemonSqueezy*KOVRA" on your statement.
+- **Per-server.** Premium is tied to the Discord server, not your account. Buying Premium on Server A doesn't unlock Premium on Server B.
+- **Instant activation.** As soon as LemonSqueezy's webhook hits our API (a few seconds), the tier flips live. No restart needed.
+- **Cancel anytime.** From Billing → Manage subscription. Premium stays active until the current period ends.
+
+## Test mode
+
+Until launch, LemonSqueezy is running in test mode. Test-mode purchases use Stripe test cards (`4242 4242 4242 4242`) and don't charge real money. The dashboard shows a "TEST" banner when active.
